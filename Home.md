@@ -17,7 +17,7 @@ _イタリア_
 
 > 引用
 
-````
+````rb
 def hoge
   puts "hoge"
 end
