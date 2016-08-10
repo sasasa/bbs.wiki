@@ -17,9 +17,10 @@ _イタリア_
 
 > 引用
 
-```def hoge
+````
+def hoge
   puts "hoge"
 end
-```
+````
 
 ### Welcome to the bbs wiki!
