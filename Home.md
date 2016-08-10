@@ -11,12 +11,11 @@
 1. にぃ
 1. さん
 
-> これはなんだ
-
 ## Welcome to the bbs wiki!
 **ふとじ**
 _イタリア_
 
+> 
 `def hoge
   puts "hoge"
 end`
