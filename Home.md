@@ -1,4 +1,4 @@
-# Welcome to the bbs wiki!
+# Welcome to the bbs wiki! H1
 [ほげほげ](http://www.yahoo.co.jp/)
 
 * いち
@@ -11,7 +11,7 @@
 1. にぃ
 1. さん
 
-## Welcome to the bbs wiki!
+## Welcome to the bbs wiki! H2
 **ふとじ**
 _イタリア_
 
@@ -22,5 +22,5 @@ def hoge
   puts "hoge"
 end
 ````
+### Welcome to the bbs wiki! H3
 
-### Welcome to the bbs wiki!
