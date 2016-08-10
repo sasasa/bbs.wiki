@@ -15,9 +15,11 @@
 **ふとじ**
 _イタリア_
 
-> 
-`def hoge
+> 引用
+
+```def hoge
   puts "hoge"
-end`
+end
+```
 
 ### Welcome to the bbs wiki!
